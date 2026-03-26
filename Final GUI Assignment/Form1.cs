@@ -91,7 +91,7 @@ namespace Final_GUI_Assignment
             btnChoice.Visible = true;
             boxGuess.Visible = true;
             upDownBet.Visible = true;
-            lblValue.Text = "Bet: " + Convert.ToString(money);
+            lblValue.Text = "Bank: " + Convert.ToString(money);
             upDownBet.Maximum = money;
         }
 
